@@ -27,3 +27,9 @@ Nova Orbit is developing its own terminal runtime and package workflow.
 | Combined preview | Recheck the milestones in one signed APK and record the Android version, architecture, and test environment. |
 
 Desktop Linux tests and command-name lookups are useful for development. They are recorded separately from Android app results.
+
+## Website
+
+The static site source is in [`site/`](site/), with `site` as the Vercel project root. Preview locally with `python3 -m http.server 8000 --directory site` and open `http://localhost:8000`.
+
+No public APK is currently published. See the [public release checklist](docs/public-release.md) for the evidence required before enabling the download.

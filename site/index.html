@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b1010">
+<meta name="description" content="Nova Orbit is an independent Android terminal project. See what is verified, what is planned, and the public APK release status.">
+<title>Nova Orbit | Android terminal</title>
+<link rel="icon" href="assets/orbit.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#overview">Skip to content</a>
+<header class="masthead">
+ <div class="wrap mast-inner">
+  <a class="brand" href="#top"><img src="assets/orbit.svg" alt="" width="36" height="36"><span>Nova Orbit</span></a>
+  <nav aria-label="Main">
+   <a href="#progress">Progress</a><a href="#download">Download</a>
+  </nav>
+  <a class="github" href="https://github.com/TechNovaLabsX/Nova-Orbit"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48l-.01-1.86c-2.78.61-3.37-1.18-3.37-1.18-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.53 2.34 1.09 2.91.84.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.99 1.03-2.69-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.03a9.59 9.59 0 0 1 5 0c1.91-1.3 2.75-1.03 2.75-1.03.55 1.38.2 2.4.1 2.65.64.7 1.03 1.6 1.03 2.69 0 3.84-2.34 4.69-4.57 4.94.36.31.68.92.68 1.85l-.01 2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></svg><span>GitHub</span></a>
+ </div>
+</header>
+<main id="top">
+<section class="hero wrap" id="overview" aria-labelledby="hero-title">
+ <div class="hero-text">
+  <p class="eyebrow"><span class="spark"></span> Android terminal · Independent project</p>
+  <h1 id="hero-title">Your Android<br>terminal.<br><em>Built for real<br class="break"> shell work.</em></h1>
+  <p class="intro">Nova Orbit is an Android terminal in development. Follow the app’s verified progress and check the availability of the public Android APK.</p>
+  <div class="actions"><a class="button primary" href="#download">Check download status <span aria-hidden="true">↓</span></a><a class="button secondary" href="#progress">View progress <span aria-hidden="true">↗</span></a></div>
+  <p class="hint"><span class="amber-dot" aria-hidden="true"></span> <span id="hero-release">Public APK not released</span></p>
+ </div>
+ <figure class="console-stage">
+  <div class="console-frame">
+   <div class="console-top"><span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span><span>nova-orbit / project-status</span><span class="live-label">STATUS</span></div>
+   <div class="console-body">
+    <p><span class="prompt" aria-hidden="true">›</span> Public release status</p>
+    <dl class="terminal-lines">
+     <div><dt>Keyboard &amp; UI checks</dt><dd class="pass">Emulator PASS</dd></div>
+     <div><dt>Command compatibility</dt><dd>In progress</dd></div>
+     <div><dt>Interactive editors</dt><dd>App tests pending</dd></div>
+     <div><dt>Package installation</dt><dd>App tests pending</dd></div>
+     <div><dt>Public APK</dt><dd class="pending" id="console-release">Not released</dd></div>
+    </dl>
+    <p class="cursor-line" aria-hidden="true">› <span class="cursor"></span></p>
+   </div>
+  </div>
+  <figcaption><span aria-hidden="true">✦</span> Project status illustration, not the running app</figcaption>
+ </figure>
+</section>
+<section class="status-strip" aria-label="Project facts">
+ <dl class="wrap status-inner">
+  <div><dt>Platform</dt><dd>Android</dd></div>
+  <div><dt>Proof so far</dt><dd>Emulator UI checks</dd></div>
+  <div><dt>Public release</dt><dd id="facts-release">Not available yet</dd></div>
+ </dl>
+</section>
+<section class="section wrap" id="progress" aria-labelledby="progress-title">
+ <p class="eyebrow"><span class="spark"></span> 01 / Development</p>
+ <div class="section-head"><h2 id="progress-title">What works, what’s next.</h2><p>Passing one emulator test does not mean every feature works on a physical Android device.</p></div>
+ <div class="cards">
+  <article class="card"><span class="card-index">01 / INTERFACE</span><h3>Keyboard &amp; UI</h3><p>Clipboard shortcuts, folder icon colors, and keeping the Nova Orbit header visible after clearing the terminal passed a scoped emulator test.</p><span class="badge pass-badge">Emulator PASS</span></article>
+  <article class="card"><span class="card-index">02 / RUNTIME</span><h3>Command compatibility</h3><p>An offline starter pack is in development. The 869-command reference is a test list, not a supported command count.</p><span class="badge">In progress</span></article>
+  <article class="card"><span class="card-index">03 / PACKAGES</span><h3>Editors &amp; installation</h3><p>Interactive editors and installing packages in the app are planned. A standalone test is not an in-app result.</p><span class="badge">App tests pending</span></article>
+ </div>
+</section>
+<section class="section wrap download-section" id="download" aria-labelledby="download-title">
+ <div class="download-card">
+  <div><p class="eyebrow"><span class="spark"></span> 02 / Public release</p><h2 id="download-title">Download Nova Orbit</h2><p id="download-status" aria-live="polite">No verified Nova Orbit APK has been published yet. When a public release is verified, its version and SHA-256 checksum will appear here.</p></div>
+  <div class="release-actions" id="release-actions"><button class="button unavailable" type="button" disabled aria-describedby="download-status">APK not available <span aria-hidden="true">↓</span></button><a href="https://github.com/TechNovaLabsX/Nova-Orbit/releases">View GitHub Releases <span aria-hidden="true">↗</span></a><p id="checksum" class="checksum" hidden></p></div>
+ </div>
+</section>
+</main>
+<footer class="wrap footer">
+ <a class="brand" href="#top"><img src="assets/orbit.svg" width="30" height="30" alt=""><span>Nova Orbit</span></a>
+ <p>Independent Android terminal project.</p>
+ <a href="https://github.com/TechNovaLabsX/Nova-Orbit">Project repository <span aria-hidden="true">↗</span></a>
+</footer>
+</body></html>
