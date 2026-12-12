@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="orbit_settings">Settings</string>
+    <string name="orbit_permissions">Permissions</string>
+    <string name="orbit_shortcuts">Keyboard shortcuts</string>
+    <string name="orbit_shortcuts_description">Editing, history and session keys</string>
+    <string name="orbit_about">About Nova Orbit</string>
+    <string name="orbit_language">App language</string>
+    <string name="orbit_language_system">Use device language</string>
+    <string name="orbit_language_english">English</string>
+    <string name="orbit_language_tamil">தமிழ்</string>
+    <string name="orbit_notification_intro_title">Allow notifications?</string>
+    <string name="orbit_notification_intro_body">Nova Orbit can show active terminal sessions in a notification. You can use the app without notifications or change your choice in Settings.</string>
+    <string name="orbit_notification_enable">Enable</string>
+    <string name="orbit_notification_skip">Keep off</string>
+</resources>
