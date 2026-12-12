@@ -14,7 +14,7 @@ The goal is at least **300 everyday commands available offline** after installin
 3. Check the package's signature, contents, version, architecture, and dependencies before installing it in the appropriate runtime. Optional packages are not downloaded automatically.
 4. If a command requires a distro-specific tool, use its supported Linux environment. Android app permissions still apply.
 
-The workflow is inspired by [Termux](https://github.com/termux/termux-app). Nova Orbit is a separate app.
+Nova Orbit is developing its own terminal runtime and package workflow.
 
 ## What counts as verified
 
